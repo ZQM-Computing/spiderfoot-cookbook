@@ -11,7 +11,7 @@
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-A **SpiderFoot cookbook** for passive OSINT automation as a service. Patterns are drawn from the ZQM fleet's SpiderFoot 4.0.0 installs as Windows services on port 5001 with tailnet-plus-LAN-only firewall rules. Passive use only; no scan is run in this cookbook, and no API keys are stored in it. It is intended for OSINT practitioners who automate passive collection behind a private service. Validate each pattern against your own data, software versions, and operating environment before adopting it.
+A **SpiderFoot cookbook** for passive OSINT automation as a service. The examples use a bundled offline event fixture; they do not run SpiderFoot or perform a scan. Keep service bindings, firewall policy, and module API keys in deployment-specific configuration rather than public cookbook documentation. It is intended for OSINT practitioners who automate passive collection behind a private service. Validate each pattern against your own data, software versions, and operating environment before adopting it.
 
 ## Repository role and status
 
@@ -21,7 +21,7 @@ A **SpiderFoot cookbook** for passive OSINT automation as a service. Patterns ar
 
 **What it contributes:** Part of the ZQM Computing geospatial portfolio. The umbrella index for the series is [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks).
 
-**Standing:** This repository is maintained independently. Automated checks cover only the paths and environments configured in its workflows; they do not establish production readiness or operational certification.
+**Standing:** This repository has no GitHub Actions workflow. The documented local standard-library tests cover the offline event normalization and JSON serialization only; they do not execute SpiderFoot, contact data sources, or validate live scan results.
 
 ## Who this is for
 
