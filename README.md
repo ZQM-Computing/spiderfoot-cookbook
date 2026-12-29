@@ -121,3 +121,37 @@ Maintained independently by ZQM Computing. The documented upstream target is Spi
 ## License
 
 MIT — see [LICENSE](LICENSE). SpiderFoot, modules, and external data retain their own terms.
+
+## Validation
+
+The repository has no GitHub Actions workflow. The documented local standard-library tests cover offline event normalization and JSON serialization only. They do not execute SpiderFoot 4.0.0, launch a service, perform a scan, contact modules/data sources, or validate live event coverage. Fleet service deployment observations are not tests of this cookbook.
+
+## Coordinate reference systems and spatial semantics
+
+The offline event fixture normalizes OSINT event fields and does not implement spatial analysis. No CRS/SRID, axis order, or measurement units apply. Do not treat an IP address, hostname, or domain as a verified physical location; any geolocation enrichment requires a separate source, provenance, uncertainty, and privacy review.
+
+## Data provenance and licensing
+
+The bundled event is an offline fixture, not a real scan result. The repository does not run SpiderFoot or perform scans. For any separately authorized live collection, retain module/source identity, retrieval timestamp, target scope, and source terms; distinguish observed events from inferred relationships. Repository code and fixture are MIT-licensed; SpiderFoot, modules, and collected third-party data retain their own licenses and terms.
+
+## Performance and operational limits
+
+The tests cover one offline event normalization path and JSON serialization. They do not measure scan throughput, module concurrency, service availability, queue growth, result completeness, or long-running operation. The live-tool patterns remain planned. No production performance or coverage claims are established.
+
+## Security
+
+Keep service bindings, firewall policy, and module API keys in deployment-specific configuration, not public cookbook documentation or source control. Restrict SpiderFoot service access to trusted networks, apply authentication and least privilege, and avoid exposing an unauthenticated management interface. Limit research to authorized scope and passive sources where that is the intended workflow. Review event values for personal data and sensitive infrastructure before retention or publication.
+
+## Relationships
+
+- **Passive reconnaissance:** [theHarvester cookbook](https://github.com/ZQM-Computing/theharvester-cookbook) and [Amass cookbook](https://github.com/ZQM-Computing/amass-cookbook) document separate offline result-normalization fixtures; they are not dependencies.
+- **Web collection:** [Scrapy cookbook](https://github.com/ZQM-Computing/scrapy-cookbook) covers permitted site scraping, which is a distinct workflow.
+- **Documentation relationship:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) indexes the series.
+
+## Maintenance
+
+Maintained independently by ZQM Computing. The documented upstream target is SpiderFoot 4.0.0 for future live-tool patterns; the current offline fixture and tests use Python's standard library. There is no Actions workflow. Keep live scan/service behavior explicitly unverified until tested in an isolated authorized environment.
+
+## License
+
+MIT — see [LICENSE](LICENSE). SpiderFoot, modules, and external data retain their own terms.
