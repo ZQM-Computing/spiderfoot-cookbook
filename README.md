@@ -78,16 +78,6 @@ python -m unittest discover -s tests
 
 The pattern contains original MIT code only; the upstream tool keeps its own license and is not bundled here.
 
-## Contributing
-
-A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
-
-## More from this series
-
-- [theharvester-cookbook](https://github.com/ZQM-Computing/theharvester-cookbook) — Passive reconnaissance: domains, emails, and hosts from public sources
-- [amass-cookbook](https://github.com/ZQM-Computing/amass-cookbook) — Passive subdomain enumeration and graph output
-- [shodan-cookbook](https://github.com/ZQM-Computing/shodan-cookbook) — Internet-device search from the command line
-
 ## Validation
 
 The repository has no GitHub Actions workflow. The documented local standard-library tests cover offline event normalization and JSON serialization only. They do not execute SpiderFoot 4.0.0, launch a service, perform a scan, contact modules/data sources, or validate live event coverage. Fleet service deployment observations are not tests of this cookbook.
@@ -114,9 +104,19 @@ Keep service bindings, firewall policy, and module API keys in deployment-specif
 - **Web collection:** [Scrapy cookbook](https://github.com/ZQM-Computing/scrapy-cookbook) covers permitted site scraping, which is a distinct workflow.
 - **Documentation relationship:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) indexes the series.
 
+## More from this series
+
+- [theharvester-cookbook](https://github.com/ZQM-Computing/theharvester-cookbook) — Passive reconnaissance: domains, emails, and hosts from public sources
+- [amass-cookbook](https://github.com/ZQM-Computing/amass-cookbook) — Passive subdomain enumeration and graph output
+- [shodan-cookbook](https://github.com/ZQM-Computing/shodan-cookbook) — Internet-device search from the command line
+
 ## Maintenance
 
 Maintained independently by ZQM Computing. The documented upstream target is SpiderFoot 4.0.0 for future live-tool patterns; the current offline fixture and tests use Python's standard library. There is no Actions workflow. Keep live scan/service behavior explicitly unverified until tested in an isolated authorized environment.
+
+## Contributing
+
+A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
 
 ## License
 
