@@ -48,7 +48,7 @@ python -m unittest discover -s tests
 
 Expected result: the fixture event is normalized into type, value, and module fields and serialized as JSON. No credentials, network calls, or SpiderFoot binary are required. The pattern does not launch SpiderFoot, perform a scan, contact data sources, or validate live results. Live-tool passes remain planned.
 
-## Patterns
+## Examples / Patterns
 
 One offline pattern is runnable now. It uses bundled fixture data; no credentials, network calls, or upstream binaries are required.
 
