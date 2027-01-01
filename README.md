@@ -33,6 +33,8 @@ OSINT practitioners who automate passive collection behind a private service.
 
 See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
 
+For the defensive operating pattern, see [Passive scan governance with SpiderFoot](docs/passive-scan-governance.md).
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
